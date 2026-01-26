@@ -8,7 +8,7 @@ ADMIN_USER_ID = int(os.environ.get("ADMIN_USER_ID", 0))
 WATCH_WORDS = [""]    # Enter words to watch for
 
 # Replace with your group chat ID
-GROUP_CHAT_ID = -1001234567890  # Must be a supergroup ID, negative number
+GROUP_CHAT_ID = # Must be a supergroup ID, negative number
 
 async def check_recent_messages(app):
     chat = await app.bot.get_chat(GROUP_CHAT_ID)
