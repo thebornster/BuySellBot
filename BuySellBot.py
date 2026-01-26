@@ -5,7 +5,7 @@ import asyncio
 
 BOT_TOKEN = os.environ.get("BOT_TOKEN")
 ADMIN_USER_ID = int(os.environ.get("ADMIN_USER_ID", 0))
-WATCH_WORDS = ["router", "modem"]
+WATCH_WORDS = [""]    # Enter words to watch for
 
 # Replace with your group chat ID
 GROUP_CHAT_ID = -1001234567890  # Must be a supergroup ID, negative number
